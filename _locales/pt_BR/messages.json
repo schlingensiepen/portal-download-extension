@@ -96,7 +96,7 @@
     "message": "Extensão do $1 $2"
   },
   "done": {
-    "message": "Encerrada – vence novamente em $1."
+    "message": "Encerrada – próximo vencimento em $1."
   },
   "due_in": {
     "message": "vence em $1 dias"
@@ -132,10 +132,10 @@
     "message": "Não foi possível acessar o serviço. Ele está em execução, e este computador confia no certificado dele? No Chrome e no Edge, a autoridade certificadora do serviço precisa ser importada como raiz confiável."
   },
   "err_unreadable": {
-    "message": "O serviço respondeu de forma ininteligível."
+    "message": "O serviço deu uma resposta que não pôde ser lida."
   },
   "err_vault_exists": {
-    "message": "Outra janela criou o armazenamento local nesse meio tempo."
+    "message": "Outra janela criou o armazenamento local nesse meio-tempo."
   },
   "every_weeks": {
     "message": "A cada quantas semanas?"
@@ -159,7 +159,7 @@
     "message": "Exporte de vez em quando as tarefas deste navegador: uma frase secreta esquecida não pode ser recuperada."
   },
   "ext_description": {
-    "message": "Os downloads de portais que vencem, de todo serviço Portal-Download e de um armazenamento neste navegador, no painel lateral."
+    "message": "No painel lateral, os downloads de portais pendentes de cada serviço Portal-Download e de um armazenamento neste navegador."
   },
   "ext_name": {
     "message": "Portal-Download"
@@ -177,7 +177,7 @@
     "message": "Senha do arquivo, se houver"
   },
   "file_too_large": {
-    "message": "O arquivo tem mais de 48 MB; não é um arquivo de troca."
+    "message": "O arquivo tem mais de 48 MB; não pode ser um arquivo de exportação."
   },
   "forgot_button": {
     "message": "Excluir o armazenamento e os serviços"
@@ -252,7 +252,7 @@
     "message": "Bloquear agora"
   },
   "login_hidden": {
-    "message": "Este backend não mostra logins a este dispositivo."
+    "message": "Este backend não mostra logins para este dispositivo."
   },
   "login_local": {
     "message": "O login fica guardado neste navegador, criptografado com a frase secreta."
@@ -288,7 +288,7 @@
     "message": "Observação (opcional)"
   },
   "note_placeholder": {
-    "message": "p. ex. o que faltava"
+    "message": "ex.: o que faltou"
   },
   "open_portal": {
     "message": "Abrir o portal em uma nova aba"
@@ -345,10 +345,10 @@
     "message": "Decida, por favor: $1"
   },
   "preview_new": {
-    "message": "Importado, porque é novo: $1"
+    "message": "Será importado, por ser novo: $1"
   },
   "preview_same": {
-    "message": "Importado, porque é igual: $1"
+    "message": "Será importado, por ser igual: $1"
   },
   "preview_title": {
     "message": "O que a importação do arquivo faz"
@@ -363,7 +363,7 @@
     "message": "Remover o serviço"
   },
   "remove_service_text": {
-    "message": "Remove o serviço desta extensão e revoga o acesso desta extensão lá."
+    "message": "Remove o serviço desta extensão e revoga o acesso dela nesse serviço."
   },
   "retry_days": {
     "message": "Após uma falha, dias"
@@ -414,7 +414,7 @@
     "message": "Bloqueado"
   },
   "url_hint": {
-    "message": "Um novo endereço faz disto uma nova tarefa para a troca; o histórico permanece."
+    "message": "Com um novo endereço, esta tarefa conta como nova ao exportar e importar; o histórico continua."
   },
   "username": {
     "message": "Nome de usuário"
@@ -564,7 +564,7 @@
     "message": "Marcar todos"
   },
   "docs_tick_none": {
-    "message": "Nenhum"
+    "message": "Desmarcar todos"
   },
   "docs_hidden": {
     "message": "Mais $1 deixados de fora, porque as palavras ou o endereço indicam uma ação como excluir, sair ou enviar arquivo."
@@ -618,7 +618,7 @@
     "message": "Leia o texto; ele contém os cinco últimos cliques, e você pode alterá-lo na caixa. Ajuste primeiro a caixa de seleção abaixo, pois ela refaz o texto; depois apague tudo o que for pessoal das palavras entre aspas."
   },
   "watch_name_portal": {
-    "message": "Nomear o portal ($1)"
+    "message": "Incluir o nome do portal ($1)"
   },
   "watch_copy": {
     "message": "Copiar o texto"
